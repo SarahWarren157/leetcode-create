@@ -1,0 +1,2 @@
+# leetcode-create
+leetcode scratchpad
